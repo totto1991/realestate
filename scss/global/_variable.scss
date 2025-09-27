@@ -1,0 +1,10 @@
+// font
+$font-serif: '游明朝', 'Yu Mincho', YuMincho, 'Hiragino Mincho Pro', 'Noto Serif JP', serif;
+
+// color
+$color-green: #4D9600;
+
+// vw関数
+@function vw($pixelSize, $baseWidth: 1080) {
+    @return calc($pixelSize / $baseWidth * 100vw);
+}
